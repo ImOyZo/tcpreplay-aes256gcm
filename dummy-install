@@ -1,0 +1,8 @@
+#!/bin/bash
+
+ORIGINAL_DIR=$(pwd)
+sudo cp "$ORIGINAL_DIR/net-iface/tcpreplay0.netdev" /etc/systemd/network/
+sudo cp "$ORIGINAL_DIR/net-iface/tcpreplay0.network" /etc/systemd/network/
+
+sudo systemctl enable systemd-networkd
+sudo systemctl restart systemd-networkd

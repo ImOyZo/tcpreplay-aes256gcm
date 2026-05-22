@@ -1,0 +1,9 @@
+[Match]
+Name=tcpreplay0
+
+[Link]
+MTUBytes=1500
+
+[Network]
+Address=69.69.69.69/24
+DHCP=no
